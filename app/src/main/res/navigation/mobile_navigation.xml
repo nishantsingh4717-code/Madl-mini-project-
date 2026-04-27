@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.stressmanagementsystem.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_mood"
+        android:name="com.example.stressmanagementsystem.ui.mood.MoodFragment"
+        android:label="@string/title_mood"
+        tools:layout="@layout/fragment_mood" />
+
+    <fragment
+        android:id="@+id/navigation_meditate"
+        android:name="com.example.stressmanagementsystem.ui.meditate.MeditateFragment"
+        android:label="@string/title_meditate"
+        tools:layout="@layout/fragment_meditate" />
+
+    <fragment
+        android:id="@+id/navigation_journal"
+        android:name="com.example.stressmanagementsystem.ui.journal.JournalFragment"
+        android:label="@string/title_journal"
+        tools:layout="@layout/fragment_journal" />
+
+    <fragment
+        android:id="@+id/navigation_stress_test"
+        android:name="com.example.stressmanagementsystem.ui.stresstest.StressTestFragment"
+        android:label="@string/title_stress_test"
+        tools:layout="@layout/fragment_stress_test" />
+
+    <fragment
+        android:id="@+id/navigation_reports"
+        android:name="com.example.stressmanagementsystem.ui.reports.ReportsFragment"
+        android:label="@string/title_reports"
+        tools:layout="@layout/fragment_reports" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.stressmanagementsystem.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/navigation_yoga"
+        android:name="com.example.stressmanagementsystem.ui.yoga.YogaFragment"
+        android:label="@string/title_yoga"
+        tools:layout="@layout/fragment_yoga" />
+
+    <fragment
+        android:id="@+id/navigation_ai_detector"
+        android:name="com.example.stressmanagementsystem.ui.ai.AIStressDetectorFragment"
+        android:label="AI Detector"
+        tools:layout="@layout/fragment_ai_stress_detector" />
+
+    <fragment
+        android:id="@+id/navigation_music"
+        android:name="com.example.stressmanagementsystem.ui.music.RelaxingMusicFragment"
+        android:label="@string/title_music"
+        tools:layout="@layout/fragment_relaxing_music" />
+
+    <fragment
+        android:id="@+id/navigation_sleep"
+        android:name="com.example.stressmanagementsystem.ui.sleep.SleepTrackerFragment"
+        android:label="@string/title_sleep"
+        tools:layout="@layout/fragment_sleep_tracker" />
+</navigation>
